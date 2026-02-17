@@ -1,0 +1,123 @@
+/* =========================
+   General Page Styling
+========================= */
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef3f7;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* =========================
+   Header
+========================= */
+
+header {
+    background-color: #0d3b66;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* =========================
+   Navigation
+========================= */
+
+nav {
+    background-color: #145da0;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   Main Layout
+========================= */
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+/* =========================
+   Content Box (CLASS)
+========================= */
+
+.content-box {
+    background-color: white;
+    width: 85%;
+    max-width: 900px;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+
+    /* Elevated look */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   Highlight Text (ID)
+========================= */
+
+#highlight {
+    font-weight: bold;
+    color: #0d3b66;
+}
+
+/* =========================
+   Images
+========================= */
+
+img {
+    width: 100%;
+    max-width: 700px;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+/* =========================
+   Lists and Headings
+========================= */
+ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    margin-top: 20px;
+    color: #0d3b66;
+}
+
+/* =========================
+   Footer
+========================= */
+
+footer {
+    background-color: #0d3b66;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* =========================
+   Time Styling
+========================= */
+
+time {
+    font-weight: bold;
+    color: #145da0;
+}
